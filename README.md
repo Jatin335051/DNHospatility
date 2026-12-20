@@ -13,7 +13,7 @@ npm run dev      # http://localhost:3000
 npm run build
 npm start
 ```
-Node 20 is required.
+Node 26 is required.
 
 ## Deploy
 Any Next.js host works. On Vercel or Netlify: import the repository, keep the default
