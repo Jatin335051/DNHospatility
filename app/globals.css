@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+/* Header height, shared by the navbar and anything that sticks or scrolls below it. */
+:root { --nav-h: 72px; }
+@media (max-width: 1000px) { :root { --nav-h: 64px; } }
+
+@theme {
+  --animate-ticker: ticker 28s linear infinite;
+  --animate-spin-slow: spin 18s linear infinite;
+  --animate-scan: scan 2.4s ease-in-out infinite alternate;
+  --animate-ride: ride 9s linear infinite;
+
+  @keyframes scan {
+    from { top: 6px; }
+    to { top: calc(100% - 10px); }
+  }
+
+  @keyframes ride {
+    from { left: -64px; }
+    to { left: 100%; }
+  }
+
+  @keyframes ticker {
+    to { transform: translateX(-50%); }
+  }
+}
+
+/* Squiggle underlines draw themselves on scroll; elsewhere they are simply shown. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .squiggle {
+      stroke-dasharray: 1;
+      animation: squiggle-draw linear both;
+      animation-timeline: view();
+      animation-range: entry 20% cover 32%;
+    }
+  }
+}
+
+@keyframes squiggle-draw {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+
+/* Hide sideways scrollbars in browsers that ignore `scrollbar-width` (older in-app browsers). */
+[class*="scrollbar-width:none"]::-webkit-scrollbar { display: none; }
+
+/* Older in-app browsers do not know `dvh`; give them the plain viewport height instead. */
+#mobile-menu { height: calc(100vh - 100%); }
+@supports (height: 100dvh) {
+  #mobile-menu { height: calc(100dvh - 100%); }
+}
