@@ -1,10 +1,10 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Pacifico } from "next/font/google";
+import { pacifico } from "../fonts";
 import Squiggle from "../Squiggle";
 
-const script = Pacifico({ subsets: ["latin"], weight: "400" });
+const script = pacifico;
 
 // baked: the photo file has badges drawn into it, so it is zoomed in to crop them out.
 const events = [

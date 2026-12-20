@@ -1,10 +1,10 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Pacifico } from "next/font/google";
+import { pacifico } from "../fonts";
 import Squiggle from "../Squiggle";
 
-const script = Pacifico({ subsets: ["latin"], weight: "400" });
+const script = pacifico;
 
 const PIZZA = "PIZZA (PAN/THIN CRUST)";
 const categories = [

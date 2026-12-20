@@ -1,12 +1,5 @@
-import { Lato, Roboto, Open_Sans, Poppins, Montserrat, Merriweather } from "next/font/google";
 import "./globals.css";
-
-const lato = Lato({ subsets: ["latin"], weight: ["400", "700"], variable: "--nf-lato" });
-const roboto = Roboto({ subsets: ["latin"], weight: ["400", "500", "700"], variable: "--nf-roboto" });
-const openSans = Open_Sans({ subsets: ["latin"], weight: ["400", "600"], variable: "--nf-open" });
-const poppins = Poppins({ subsets: ["latin"], weight: ["400", "600"], variable: "--nf-poppins" });
-const montserrat = Montserrat({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--nf-montserrat" });
-const merriweather = Merriweather({ subsets: ["latin"], weight: ["300", "400", "700"], style: ["normal", "italic"], variable: "--nf-merri" });
+import { lato, roboto, openSans, poppins, montserrat, merriweather } from "./fonts";
 
 export const metadata = {
   title: "DN Snacks Xpress – A Journey of Taste & Trust",

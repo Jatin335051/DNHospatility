@@ -2,11 +2,11 @@
 
 import MapEmbed from "../MapEmbed";
 import { useState } from "react";
-import { Pacifico } from "next/font/google";
+import { pacifico } from "../fonts";
 import Squiggle from "../Squiggle";
 import { YOUTUBE_URL, INSTAGRAM_URL, HANDLE, external, YouTubeIcon, InstagramIcon, youtubeBg, instagramBg } from "../socialLinks";
 
-const script = Pacifico({ subsets: ["latin"], weight: "400" });
+const script = pacifico;
 
 const EMAIL = "Dnhospitality.corp@gmail.com";
 const PHONE = "761777 7774";

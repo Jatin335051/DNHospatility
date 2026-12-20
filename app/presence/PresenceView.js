@@ -4,12 +4,12 @@ import Link from "next/link";
 import MapEmbed from "../MapEmbed";
 
 import { useEffect, useState } from "react";
-import { Pacifico } from "next/font/google";
+import { pacifico } from "../fonts";
 import Squiggle from "../Squiggle";
 import Marquee from "../Marquee";
 import { locations } from "../locations";
 
-const script = Pacifico({ subsets: ["latin"], weight: "400" });
+const script = pacifico;
 
 const PIN = "M12 22s7-6.500 7-12a7 7 0 10-14 0c0 5.500 7 12 7 12Zm0-9.500a2.500 2.500 0 100-5 2.500 2.500 0 000 5Z";
 

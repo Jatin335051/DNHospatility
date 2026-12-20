@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { Pacifico } from "next/font/google";
+import { pacifico } from "../fonts";
 import Squiggle from "../Squiggle";
 import CountUp from "../CountUp";
 import {
@@ -10,7 +10,7 @@ import {
 } from "../socialLinks";
 import { stats, featured, reels, videos, podcasts, gallery } from "./hubData";
 
-const script = Pacifico({ subsets: ["latin"], weight: "400" });
+const script = pacifico;
 
 const tabs = [
   { id: "all", label: "All" },
